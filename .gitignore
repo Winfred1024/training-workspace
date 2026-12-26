@@ -1,0 +1,15 @@
+.local/
+.env
+.venv/
+**/__pycache__/
+.pytest_cache/
+web/node_modules/
+web/dist/
+*.pyc
+.ruff_cache/
+
+.env.*
+*.sqlite*
+*.dump
+*.log
+.DS_Store
